@@ -1,0 +1,6 @@
+numpy
+pdfplumber
+rank-bm25
+sentence-transformers
+python-docx
+python-pptx

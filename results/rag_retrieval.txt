@@ -1,0 +1,636 @@
+================================================================================
+RAG retrieval-only report
+================================================================================
+
+Settings: top_k=5, bm25_candidates=20, min_similarity=0.5
+
+Q1 (A)
+Ce prevede Universitatea despre discriminare și bullying/violență psihologică în mediul universitar?
+status=ok max_score=0.597
+
+[Fragment 1] score=0.597 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=3-3 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0006
+Administrație și Senatul
+Universitar, cu statutul de invitat permanent.
+Art. 6
+(1) Studenții sunt membri egali ai comunității academice și, alături de asociațiile studențești
+care au drept scop reprezentarea studenților, sunt parteneri ai structurilor decizionale ale
+Universității.
+(2) Deciziile sau hotărârile ce vizează în mod direct studenții trebuie adoptate în urma
+consultării reprezentanților studenților.
+(3) Activitatea studenților în cadrul Universității și a comunității universitare este
+reglementată de următoarele principii:
+(a) principiul nediscriminării, în baza căruia toți studenții beneficiază de egalitate de
+tratament din partea instituției de învățământ superior. Orice discriminare directă sau
+indirectă față de student este interzisă;
+(b) principiul dreptului la asistență și la servicii complementare gratuite, exprimat prin:
+consilierea și informarea studentului de către cadrele didactice, în afara orelor de
+curs și de activități aplicative, consilierea în vederea orient
+
+[Fragment 2] score=0.577 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=6-6 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0017
+ășurate în cadrul
+Universității, conform legislației în vigoare, a Cartei Universității și, dacă este cazul,
+a contractului dintre părți;
+(o) dreptul de a beneficia gratuit de servicii de informare și consiliere academică,
+profesională, psihologică și socială, conexe activității de învățământ, puse la
+dispoziție de Universitate, potrivit Cartei sau regulamentelor acesteia. Informaţiile
+privind aceste servicii, modalitatea de a le accesa, datele de contact şi programul
+acestora trebuie sa fie disponibile pe pagina web a Universităţii;
+(p) dreptul a întrerupe și relua studiile conform legislației în vigoare și reglementărilor
+Universității;
+(q) dreptul de a studia în limba maternă sau într-o limbă de circulație internațională, în
+limita locurilor atribuite pentru acest tip de program de studii;
+(r) dreptul de a beneficia, la cerere, de feedback personalizat din partea cadrelor
+didactice în urma fiecărui proces de evaluare la care participă;
+(s) dreptul la o evaluare obiectivă și nediscri
+
+[Fragment 3] score=0.575 | doc=Regulament-Intern | pages=39-39 | chunk=Regulament-Intern_chunk_0137
+mportament care constă în a dispune, scris sau verbal, unei persoane să utilizeze o formă
+de discriminare, care are la bază unul dintre criteriile menționate anterior, împotriva uneia sau
+mai multor persoane este considerat discriminare în sensul prezentului Regulament intern și este
+interzis la nivelul U.B.
+Art. 143.
+(1) În vederea eliminării tuturor formelor de discriminare, la nivelul U.B. se adoptă măsuri:
+a) pentru protecţia persoanelor defavorizate care nu se bucură de egalitatea şanselor;
+b) pentru mediere prin soluţionarea pe cale amiabilă a conflictelor apărute în urma
+săvârşirii unor acte/fapte de discriminare;
+c) pentru sancţionarea imediată a comportamentului discriminatoriu prevăzut în
+dispoziţiile art. 141 alin. (2) - (7).
+(3) La nivelul U.B. a fost adoptată „Procedura privind gestionarea hărțuirii pe criteriu de sex,
+precum și a hărțuirii orale la locul de muncă” și a fost numită Comisia de primire și
+soluționare a cazurilor de hărțuire.
+Art. 144.
+Diferenţa de tratament
+
+[Fragment 4] score=0.562 | doc=Regulament-Intern | pages=38-38 | chunk=Regulament-Intern_chunk_0132
+eni, excluderea privilegiilor şi discriminării.
+Art. 141.
+(1) În cadrul U.B. este interzisă orice formă de discriminare directă sau indirectă față de un
+Salariat, discriminare prin asociere, hărțuire sau faptă de victimizare pe bază de rasă,
+naţionalitate, etnie, limbă, religie, categorie socială, convingeri, sex, orientare sexuală,
+vârstă, handicap, boală cronică necontagioasă, infectare HIV, apartenenţă la o categorie
+defavorizată, precum şi orice alt criteriu care are ca scop sau efect restrângerea, înlăturarea
+recunoaşterii, folosinţei sau exercitării, în condiţii de egalitate, a drepturilor omului şi a
+libertăţilor fundamentale sau a drepturilor recunoscute de lege, în domeniul politic,
+economic, social şi cultural sau în orice alte domenii ale vieţii publice.
+(2) Constituie discriminare directă actele şi faptele de excludere, deosebire, restricţie sau
+preferinţă, întemeiate pe unul sau mai multe dintre criteriile prevăzute la alin. (1), care au ca
+scop sau ca efect neacordarea, r
+
+[Fragment 5] score=0.482 | doc=Carta-UB_2023_armonizare-L199_2023_Final | pages=6-7 | chunk=Carta-UB_2023_armonizare-L199_2023_Final_chunk_0017
+elul facultăţii ori Universităţii sunt incompatibile cu statutul de
+parlamentar, cu alte demnități publice precum și cu funcțiile de conducere în autoritățile publice
+centrale sau locale.
+Art. 9
+(1) În considerarea caracterului universal al cunoaşterii ştiinţifice, Universitatea promovează
+parteneriatul şi relaţiile de colaborare în domeniul învăţământului şi ştiinţei cu institute de
+învăţământ superior şi de cercetare din România şi din străinătate, raporturi ce sunt fundamentate
+6
+
+pe principiile democraţiei, libertăţii academice, egalităţii şi deschiderii spre integrare în
+comunitatea ştiinţifică internaţională.
+(2) Parteneriatul prevăzut la alin. (1) se poate materializa sub forma doctoratelor în cotutelă şi a
+programelor de master şi doctorat comune, ca şi prin orice fel de colaborare/cooperare ştiinţifică
+la nivel individual sau instituţional.
+Art. 10
+Universitatea recunoaște, prin acordarea de titluri și diplome onorifice, contribuţia unor personalităţi,
+din ţară şi din străinăt
+
+Q2 (A)
+Ce drepturi au studenții cu dizabilități privind accesul adaptat în spațiile universitare și sprijinul oferit?
+status=ok max_score=0.861
+
+[Fragment 1] score=0.861 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=4-4 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0009
+i de
+intervenție specializată în vederea implementării normelor privind accesibilizarea
+învățământului superior pentru persoanele cu dizabilități.
+(2) Studenții cu dizabilități beneficiază și de:
+(a) dreptul de a dispune de condiţii adecvate pentru desfășurarea activităților academice,
+sociale, culturale și administrative în cadrul Universității;
+(b) dreptul de a beneficia de sprijin în identificarea și derularea practicii de specialitate;
+(c) dreptul de a avea acces la servicii de informare și comunicații adecvate;
+(d) dreptul de a participa la taberele studențești, în conformitate cu prevederile legale.
+Art. 8
+(1) În cadrul procesului academic, dar și în toate activitățile conexe acestuia, studentul se
+bucură de următoarele drepturi:
+(a) dreptul de a beneficia de gratuitatea învăţământului, conform Legii învățământului
+superior nr. 199/2023, pe durata studiilor universitare prevăzută prin Hotărâre de
+Guvern pentru programul de studii respectiv, pentru toate activităţile din planul de
+
+[Fragment 2] score=0.711 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=3-4 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0008
+, în cadrul Universității;
+3
+
+(e) principiul transparenței și al accesului la informații, în baza căruia studenții au
+dreptul de acces liber și gratuit la informații care privesc propriul parcurs educațional
+și serviciile oferite de Universitate, inclusiv informații cu privire la programă și
+cadrele didactice, precum și la viața comunității academice din care fac parte, în
+conformitate cu prevederile legii.
+DREPTURILE STUDENȚILOR
+Art. 7
+(1) Studenții cu dizabilități fizice au dreptul să aibă acces adaptat acestora în totalitatea
+spațiilor universitare, la asigurarea unui interpret în limbaj mimico-gestual, precum și la
+condiții adecvate pentru desfășurarea normală a activităților academice, sociale, culturale
+și administrative în cadrul instituțiilor de învățământ superior, conform Planului de
+intervenție specializată în vederea implementării normelor privind accesibilizarea
+învățământului superior pentru persoanele cu dizabilități.
+(2) Studenții cu dizabilități beneficiază și de:
+(a)
+
+[Fragment 3] score=0.652 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=7-7 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0021
+e
+de la bugetul de stat sau din bugetele instituțiilor de învățământ superior;
+(bb) dreptul de a avea acces la toate informațiile administrative de interes public și
+general pentru comunitatea universitară, într-o limbă de circulație internațională.
+(2) Studenții au dreptul de a beneficia de burse şi alte forme de sprijin material, de a fi cazați
+în cămine, de a lua masa la cantinele Universităţii și de a beneficia de tabere studențești,
+în conformitate cu normele legale în vigoare şi cu regulamentele stabilite de Universitate.
+(3) Studenții nu pot fi constrânși să participe la mai mult de 8 ore pe zi de activități didactice
+prevăzute în planul de învățământ al programului de studii la care sunt înmatriculați, cu
+excepția disciplinelor facultative sau care fac obiectul unui alt contract de studii.
+(4) Studenții au dreptul de a beneficia de consultații cu cadrele didactice care desfășoară
+activități de predare cu aceștia în semestrul respectiv, în conformitate cu reglementările
+legale.
+
+[Fragment 4] score=0.643 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=10-10 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0036
+de credite de studii transferabile, conform legislației în vigoare. Numărul
+creditelor şi modalitatea de acordare a acestora sunt stabilite de Senatul Universităţii.
+Art. 14
+Studenţii beneficiază de următoarele drepturi sociale:
+(a) asistență medicală, stomatologică şi psihologică gratuită în cabinetele medicale,
+cabinetele stomatologice din Universitate, în policlinici și unități spitaliceşti, în
+conformitate cu legislația în vigoare;
+(b) cazare, cu excepţia cazului în care studiază în localitatea de domiciliu, în condiţiile
+legii;
+(c) subvenţii pentru cazare studenţilor care aleg altă formă de cazare decât căminele
+Universității pentru că nu au putut beneficia de un loc de cazare în urma proceselor
+de repartizare demarate de Universitate;
+(d) dreptul de a avea acces gratuit în spaţiile universitare pentru a organiza proiecte
+pentru studenţi sau pentru a derula activităţile extracurriculare interne, în afara
+orarului activităților didactice şi a altor activităţi prestabilite, în conf
+
+[Fragment 5] score=0.640 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=7-7 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0022
+studii.
+(4) Studenții au dreptul de a beneficia de consultații cu cadrele didactice care desfășoară
+activități de predare cu aceștia în semestrul respectiv, în conformitate cu reglementările
+legale.
+(5) Studenții au dreptul de a le fi recunoscute competențele dobândite în contexte nonformale
+și informale, în conformitate cu legislația în vigoare.
+Art. 9
+(1) Studenţii au dreptul de a cunoaşte mecanismele prin care se stabilesc taxele de studiu,
+precum şi alte taxe percepute de instituția de învățământ superior, în conformitate cu Carta
+Universității.
+(2) Studenţii au dreptul să fie informaţi cu privire la numărul, tipul şi cuantumul fiecărei taxe
+practicate de instituțiile de învățământ superior. Cuantumul taxelor este aprobat de Senatul
+universitar și publicat pe site-ul instituțiilor de învățământ superior cu cel puțin 3 luni
+înainte de începutul fiecărui an universitar. Taxa de studiu nu se poate modifica în cursul
+unui ciclu de studii, decât prin indexarea cu rata inflației.
+(3) St
+
+Q3 (A)
+Cum se poate contesta o notă obținută la un examen scris și cine soluționează contestația?
+status=ok max_score=0.703
+
+[Fragment 1] score=0.703 | doc=Regulament-evaluare-si-notare-a-studentilor-UB-2024 | pages=8-9 | chunk=Regulament-evaluare-si-notare-a-studentilor-UB-2024_chunk_0033
+cum urmează:
+(i) la examenele orale / de aptitudini artistice se ia în considerare nota menționată în carnetul
+de student;
+(ii) la examenele scrise se reverifică nota acordată.
+8
+
+(2) În cazul în care nota obținută de student nu a fost consemnată în catalog, acesta fiind trecut
+”absent”, studentul are dreptul de a solicita cadrului didactic titular de disciplină rectificarea, prin
+trecerea notei.
+(3) În situațiile prevăzute mai sus, studentul contactează cadrul didactic în vederea rectificării.
+Dacă solicitarea este întemeiată, cadrul didactic titular procedează la modificare / rectificare
+potrivit prezentelor prevederi. Orice solicitare de rectificare se face până la finalizarea activităților
+aferente anului universitar în care a intervenit nevoia de rectificare.
+Art. 20
+(1) Conducerea departamentelor trebuie să analizeze la finalul anului universitar distribuția notelor
+pentru fiecare disciplină pentru studii universitare de licență și, doar, în cazurile în care studenții
+sesizează,
+
+[Fragment 2] score=0.696 | doc=Regulament-evaluare-si-notare-a-studentilor-UB-2024 | pages=3-4 | chunk=Regulament-evaluare-si-notare-a-studentilor-UB-2024_chunk_0012
+e să susțină examenul la disciplina facultativă, în caz opus fiind
+considerat restanțier.
+CONTESTAȚIA
+Art. 7
+(1) Studentul poate contesta nota obținută la evaluările scrise. Se recomandă ca în prealabil
+studentul să solicite feedback personalizat de la profesorul evaluator. Contestațiile se depun /
+transmit la secretariatul facultății în termen de 48 de ore de la afișarea / comunicarea rezultatelor,
+dacă regulamentul facultății nu prevede altfel, în forma tehnică folosită de facultate. Secretariatul
+înaintează contestațiile conducerii facultății, respectiv directorului departamentului de care
+aparține disciplina la care s-a realizat evaluarea contestat.
+3
+
+(2) Comisia de contestații este propusă de directorul departamentului în al cărui stat de funcții este
+cuprinsă disciplina și aprobată de decanul facultății. Comisia de contestații este formată din
+minimum două cadre didactice de specialitate (care nu au evaluat inițial lucrarea), din care cel
+puțin una deține gradul didactic de lect
+
+[Fragment 3] score=0.658 | doc=Regulament-evaluare-si-notare-a-studentilor-UB-2024 | pages=3-3 | chunk=Regulament-evaluare-si-notare-a-studentilor-UB-2024_chunk_0009
+În situații excepționale, exterioare voinței sale și dovedite prin înscrisuri, studentul care nu se
+poate prezenta sau, după caz, nu s-a putut prezenta la examen conform programării cu grupa sa,
+poate solicita prezentarea la examen cu altă serie / grupă, în aceeași sesiune de examen. Cererea
+scrisă, înregistrată sau trimisă pe adresa de email a secretariatului, avizată de titularul de curs, este
+aprobată de decan.
+(4) Eventualele modificări ale datelor de examen programate sunt solicitate în scris decanului
+facultăţii de către cadre didactice sau studenţi (ambele părți trebuie să își manifeste acordul).
+Decanul facultăţii analizează şi decide asupra oportunităţii modificării datei programate pentru
+examen.
+Art. 6
+(1) Au dreptul să se prezinte la proba de evaluare finală aferentă semestrului studenţii care şi-au
+îndeplinit toate obligaţiile profesionale, inclusiv cele referitoare la prezență, specificate în fişa
+disciplinei respective, aduse la cunoştinţa studenţilor la începutul semest
+
+[Fragment 4] score=0.653 | doc=Regulament-evaluare-si-notare-a-studentilor-UB-2024 | pages=4-4 | chunk=Regulament-evaluare-si-notare-a-studentilor-UB-2024_chunk_0016
+privind baremul se adresează cadrului
+didactic titular care a realizat evaluarea, în termen de 24 de ore de la afișarea sau comunicarea
+baremului. Cadrul didactic soluționează contestația în termen de două zile de la primire. În cazul
+admiterii contestației, cadrul didactic titular și, după caz, ceilalți corectori aplică baremul astfel
+corectat sau completat pentru toți studenții evaluați, indiferent dacă au formulat sau nu contestație
+cu privire la barem.
+EVALUAREA PARȚIALĂ
+Art. 8
+(1) Prin evaluare parțială se înțelege acea examinare care are loc, de obicei, la jumătatea
+semestrului și care se referă la evaluarea materiei parcurse până în acel moment.
+(2) În cursul semestrului universitar se poate organiza evaluarea parţială a gradului de acumulare
+a rezultatelor învățării până la o dată stabilită. Evaluarea parţială trebuie să fie prevăzută în fișa
+disciplinei.
+(3) Participarea la această formă de evaluare nu este obligatorie pentru studenţi și, în cazul
+neprezentării studentului, n
+
+[Fragment 5] score=0.650 | doc=Regulament-evaluare-si-notare-a-studentilor-UB-2024 | pages=4-4 | chunk=Regulament-evaluare-si-notare-a-studentilor-UB-2024_chunk_0015
+ru fiecare subiect, cu excepția cazurilor în care în fișa disciplinei
+există mențiuni în acest sens. De asemenea, nu este admisibilă contestația privind ponderea
+evaluării continue pe parcursul semestrului în nota finală, dacă aceasta se înscrie în limitele
+indicate în fișa disciplinei, sau acele rezultate ale evaluării continue care nu s-au bazat pe lucrări
+scrise (teste, teme), ci pe aprecierea, de către cadrul didactic, a participării active a studentului în
+activitățile didactice.
+(6) Studentul are dreptul de a contesta baremul de evaluare, în măsura în care acesta conține
+răspunsuri eronate prin raportare la bibliografia obligatorie pentru examen, ori dacă subiectele
+abordează tematici care nu fac parte din această bibliografie.
+(7) Pentru asigurarea unei evaluări unitare, contestația privind baremul se adresează cadrului
+didactic titular care a realizat evaluarea, în termen de 24 de ore de la afișarea sau comunicarea
+baremului. Cadrul didactic soluționează contestația în termen d
+
+Q4 (A)
+Care este numărul maxim de ore pe zi de activități didactice la care pot fi constrânși studenții să participe?
+status=ok max_score=0.625
+
+[Fragment 1] score=0.625 | doc=Regulament-evaluare-si-notare-a-studentilor-UB-2024 | pages=4-4 | chunk=Regulament-evaluare-si-notare-a-studentilor-UB-2024_chunk_0016
+privind baremul se adresează cadrului
+didactic titular care a realizat evaluarea, în termen de 24 de ore de la afișarea sau comunicarea
+baremului. Cadrul didactic soluționează contestația în termen de două zile de la primire. În cazul
+admiterii contestației, cadrul didactic titular și, după caz, ceilalți corectori aplică baremul astfel
+corectat sau completat pentru toți studenții evaluați, indiferent dacă au formulat sau nu contestație
+cu privire la barem.
+EVALUAREA PARȚIALĂ
+Art. 8
+(1) Prin evaluare parțială se înțelege acea examinare care are loc, de obicei, la jumătatea
+semestrului și care se referă la evaluarea materiei parcurse până în acel moment.
+(2) În cursul semestrului universitar se poate organiza evaluarea parţială a gradului de acumulare
+a rezultatelor învățării până la o dată stabilită. Evaluarea parţială trebuie să fie prevăzută în fișa
+disciplinei.
+(3) Participarea la această formă de evaluare nu este obligatorie pentru studenţi și, în cazul
+neprezentării studentului, n
+
+[Fragment 2] score=0.584 | doc=Regulament-evaluare-si-notare-a-studentilor-UB-2024 | pages=9-9 | chunk=Regulament-evaluare-si-notare-a-studentilor-UB-2024_chunk_0035
+ătre consiliul de administrație.
+(3) Consiliile departamentelor calcluează (după desfășurarea tuturor sesiunilor din anul
+universitar) ponderea notelor de 9 și 10 din totalul studenților promovați. Dacă această pondere
+este mai mică de 5 % din total, respectiv, mai mare de 75 % din total se analizează cauzele care
+au determinat această situație și măsurile care se impun.
+DISPOZIȚII FINALE
+Art. 21
+(1) Verificarea modului în care se aplică prezentul regulament se realizează de către directorul de
+departament şi decan.
+(2) Studenții au dreptul de a sesiza conducerii facultății încălcarea prezentului Regulament, de
+către cadrele didactice sau de către alți studenți. Conducerea Facultății este obligată să verifice
+faptele semnalate și să ia măsurile care se impun.
+Art. 22 Facultățile pot avea prevederi proprii care nu pot deroga de la prezentul document.
+Art. 23 Prezentul regulament completează R.A.P.S. și intră în vigoare în anul universitar următor
+aprobării în ședința Senatului din _17.0
+
+[Fragment 3] score=0.550 | doc=RAPS_-2025 | pages=16-16 | chunk=RAPS_-2025_chunk_0059
+. referatul de recunoaștere și echivalare se întocmește în 2 exemplare. Un exemplar se înmânează
+studentului, sub semnătură, celălalt exemplar se arhivează la cataloagele promoției cu care acesta își
+continuă studiile. Studentul poate depune contestație în termen de 48 ore de la primirea referatului de
+echivalare, decizia comisiei de contestații fiind definitivă;
+d. studentul trebuie să se prezinte la orele de curs/ lucrări practice/ seminare pentru disciplinele la care
+are de susținut diferențe. Aceste examene de diferență se susțin în sesiunile programate conform
+structurii anului universitar, odată cu studenții din anul de studii la care se studiază disciplina.
+IX.4. Mobilitatea academică
+Art. 47
+(1) Potrivit legii, mobilitatea academică reprezintă dreptul studenților de a li se recunoaște, în condițiile
+legii, creditele transferabile dobândite la alte instituții de învățământ superior acreditate sau autorizate
+provizoriu din țară sau din străinătate sau la alte programe de studii d
+
+[Fragment 4] score=0.537 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=9-9 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0032
+le, în calitate de studenți reprezentanți.
+(3) Statutul de student reprezentant nu poate fi condiționat de conducerea Universității,
+inclusiv în raport cu performanţele academice sau prezenţa la activități didactice. Cadrele
+didactice nu se pot implica în procedurile de alegere a studenţilor reprezentanţi, indiferent
+de nivelul de reprezentare.
+(4) Un student nu poate avea calitatea de student reprezentant în structuri decizionale
+(consiliul facultății, senatul universitar, consiliul de administraţie) pentru mai mult de 5
+ani, indiferent de perioada în care s-au derulat mandatele şi de întreruperile acestora,
+excepție făcând mandatele de reprezentare în Consiliul Școlii Doctorale și Consiliul
+Studiilor Universitare de Doctorat, care se reglementează prin Cartă.
+(5) Un student înmatriculat la un program de studii universitare de scurtă durată, licență sau
+masterat și care are încheiat un contract individual de muncă cu instituția de învățământ
+superior la care este înmatriculat este inc
+
+[Fragment 5] score=0.530 | doc=Regulament-Intern | pages=29-29 | chunk=Regulament-Intern_chunk_0102
+Salariații pot fi învoiți de către şefii ierarhici prin acordul lor scris (e-mail sau orice altă formă
+scrisă) să lipsească în interes personal de la serviciu, de regulă, un număr maximum 4 ore în
+cursul unei zile, în mod ocazional, cu condiția ca aceştia să facă dovada îndeplinirii la zi a
+sarcinilor de serviciu, inclusiv prin recuperare în baza unui program agreat cu șeful ierarhic.
+Art. 94.
+În cazul în care un Angajat urmează sa înceapă programul de lucru cu întârziere sau să absenteze
+de la locul de muncă, acesta va solicita acordul superiorului ierarhic cu cel puțin o oră înainte de
+începerea programului de lucru. În cazul în care acest termen nu poate fi respectat din motive
+obiective și justificate, acordul/ informarea trebuie să fie făcută de îndată ce este posibil. În caz
+de absență, Angajatul trebuie să informeze el însuși despre acest lucru, cu excepția cazurilor de
+boală gravă/ accident sau a altor situații în care Angajatul nu este în măsura să comunice absența
+sa. În ace
+
+Q5 (A)
+Ce reduceri au studenții la transportul local/feroviar/metrou și până la ce vârstă se aplică?
+status=ok max_score=0.664
+
+[Fragment 1] score=0.664 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=10-10 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0035
+emeiul autonomiei universitare.
+(2) Studenţii înmatriculaţi la forma de învăţământ cu frecvenţă în Universitate beneficiază
+de tarif redus cu 90% pe mijloacele de transport local în comun, transportul intern auto,
+cu metroul, precum și pentru transportul intern feroviar la toate categoriile de trenuri,
+clasa a II-a și naval, pe tot parcursul anului calendaristic, conform prevederilor legale,
+până la împlinirea vârstei de 30 de ani.
+(3) Studenţii beneficiază de tarife reduse cu 75% pentru accesul la muzee, concerte,
+spectacole de teatru, operă, film, la bazele sportive publice, precum şi la alte manifestări
+culturale şi sportive organizate de instituţii publice, în limita bugetelor aprobate.
+(4) Studenţii sunt încurajaţi să participe la acţiuni de voluntariat, pentru care pot primi un
+număr de credite de studii transferabile, conform legislației în vigoare. Numărul
+creditelor şi modalitatea de acordare a acestora sunt stabilite de Senatul Universităţii.
+Art. 14
+Studenţii beneficiază de
+
+[Fragment 2] score=0.500 | doc=RAPS_-2025 | pages=10-10 | chunk=RAPS_-2025_chunk_0033
+ile specifice programului de studii la care participă, i se
+recunosc activităţile desfăşurate şi examenele susţinute, pe baza documentelor de studii emise de
+respectivele instituţii.
+(2) Prevederea este valabilă doar pentru mobilitățile realizate cu avizul decanului şi cu aprobarea
+rectorului.
+(3) Recunoaşterea (echivalarea) examenelor promovate şi a anilor de studii efectuați la alte universități
+se aprobă de către decanul facultăţii, în baza situației școlare emise de instituția la care a efectuat
+mobilitatea.
+(4) Mobilitățile Erasmus se finalizează cu un atestat de recunoaștere, aprobat de decanul facultății, prin
+care se specifică disciplinele, notele, numărul de credite și formele de evaluare ce sunt recunoscute,
+precum și examenele de diferență la care trebuie să se prezinte studentul în facultate pentru a obține
+recunoașterea completă a 30, respectiv 60 de credite de studii corespunzătoare mobilității.
+(5) Atestatul de recunoaștere a rezultatelor ERASMUS+/ Erasmus CIVIS devine c
+
+[Fragment 3] score=0.473 | doc=RAPS_-2025 | pages=14-15 | chunk=RAPS_-2025_chunk_0052
+echivalentă cu durata concediului medical acordat. Studenții pot solicita întreruperea
+studiilor pentru creşterea şi îngrijirea copilului, conform prevederilor legale.
+(2) La reluarea studiilor, studenta/ studentul susţine eventualele diferenţe rezultate în urma modificării
+planurilor de învăţământ (în regim gratuit) şi i se recunosc examenele promovate până la momentul
+întreruperii duratei de școlarizare.
+Art. 37
+La expirarea întreruperii studiilor, studentul depune cerere de reluare a studiilor în perioada 1-25
+septembrie. În caz contrar, este exmatriculat.
+IX.2. Exmatricularea
+Art. 38
+Exmatricularea se poate realiza la cererea studentului sau din iniţiativa facultăţii.
+Art. 39
+Exmatricularea la cerere
+(1) Studentul care, din motive personale, solicită retragerea de la studii este exmatriculatÎn dispoziția
+de exmatriculare și în Registrul matricol va apărea mențiunea ”la cerere”.
+14
+
+(2) Studentul depune la secretariat o cerere-tip. Rectorul universităţii aprobă cererea avizată în p
+
+[Fragment 4] score=0.449 | doc=RAPS_-2025 | pages=4-4 | chunk=RAPS_-2025_chunk_0011
+. În atribuirea
+creditelor de studii transferabile dintr-un semestru, se are în vedere o perioadă de minimum 17
+săptămâni.
+(7) La începutul fiecărui an universitar, facultățile au obligația afișării pe pagina de internet a structurii
+anului universitar și a planurilor de învățământ pentru fiecare program de studii, atât în limba română
+cât și în limba engleză.
+(8) Fișa disciplinei se aduce la cunoștința studentului de către cadrul didactic titular al disciplinei în
+cadrul primului curs/ seminar al semestrului și se afișează pe siteul facultății, în cel mult 2 săptămâni
+de la începerea anului universitar. Aceasta poate fi modificată, în condiții excepționale, de către
+titularul de curs, cu aprobarea consiliului departamentului, cu acordul tuturor studenților, obținut prin
+reprezentanții acestora.
+Art. 5
+Candidatul admis la un program de studii are calitatea de student pe întreaga perioadă a prezenței sale
+în cadrul programului respectiv, de la înmatriculare și până la dobândirea statutu
+
+[Fragment 5] score=0.410 | doc=RAPS_-2025 | pages=13-13 | chunk=RAPS_-2025_chunk_0045
+e locuri speciale (locuri pentru minoritățile
+pentru care nu există programe de studii în limba minorității respective, pentru studenții
+proveniți de la licee din mediul rural, pentru studenții proveniți din sistemul de protecție socială,
+studenții cu cerințe educaționale speciale/ dizabilități, studenții înmatriculați pe locuri de
+olimpici), cei care nu mai au dreptul să urmeze cursuri la buget, care nu îndeplinesc condiţiile
+pentru ocuparea unui loc finanţat prin granturi de studii (studiază sau au studiat pe locuri
+subvenţionate la o altă facultate);
+g. pentru studentul înmatriculat în unul din anii de studii II/ III/ IV pe loc subvenționat și care
+solicită întreruperea studiilor până la data de 30 octombrie a anului universitar în curs, anul
+finanțat nu se consideră consumat. La reluarea studiilor, acesta poate participa la procesul de
+reclasificare cu seria cu care își reia studiile. Locul la buget rămas disponibil este ocupat de
+următorul student care întrunește condițiile, confo
+
+Q6 (A)
+Ce tipuri de burse pot primi studenții și unde este menționat acest lucru în regulament?
+status=ok max_score=0.716
+
+[Fragment 1] score=0.716 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=11-11 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0039
+a
+servicii de consiliere;
+(j) dreptul de a beneficia de acces la bazele sportive ale Universității, în afara orarului
+activităților didactice programate în aceste spații, în conformitate cu regulamentele
+instituționale universitare.
+Art. 15
+(1) Studenţii pot beneficia de următoarele tipuri de burse din fondurile de la bugetul de stat:
+(a) burse de excelență olimpică I/ internațională;
+(b) burse de performanță;
+(c) burse de studiu;
+(d) burse pentru masterat didactic;
+(e) burse pentru învățământ dual;
+(f) burse sociale;
+(g) burse speciale;
+(h) burse de performanță sportivă.
+(2) Bursele menționate la alin. (1) se acordă în baza criteriilor specifice stabilite prin
+Metodologia de acordare a burselor și altor forme de sprijin pentru studenții Universității
+din București.
+(3) Studenții pot beneficia de burse speciale din fondurile proprii ale Universității pentru
+stimularea și recompensarea performanțelor academice, culturale artistice și/ sau sportive
+ale studenților, precum și implicarea a
+
+[Fragment 2] score=0.694 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=11-12 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0040
+icia de burse speciale din fondurile proprii ale Universității pentru
+stimularea și recompensarea performanțelor academice, culturale artistice și/ sau sportive
+ale studenților, precum și implicarea acestora în activități extracurriculare derulate în
+departamentele administrative ale instituției, care deservesc comunitatea academică.
+OBLIGAȚIILE STUDENȚILOR
+11
+
+Art. 16
+Studentul are următoarele obligații:
+(a) să îndeplinească toate îndatoririle ce îi revin potrivit planului de învăţământ şi fișei
+disciplinei, în bune condiţii şi la timp, în scopul unei temeinice pregătiri profesionale;
+(b) să respecte normele de disciplină și etică universitară cuprinse în Legea nr.199/2023,
+Codul studentului, Carta Universitară, Regulamentul privind activitatea profesională a
+studenților, Codul de Etică și Deontologie al Universității din București, în celelalte
+regulamente ale instituției, în contractul de școlarizare, precum și în toate actele
+normative incidente.
+(c) să folosească cu grijă bunurile
+
+[Fragment 3] score=0.685 | doc=RAPS_-2025 | pages=4-5 | chunk=RAPS_-2025_chunk_0013
+eficia de finanţare de la bugetul de stat pentru un singur program de studii
+universitare de masterat. Prin excepție, absolvenţii unui program de studii universitare de masterat care
+au beneficiat de finanţare de la bugetul de stat pot urma un program de studii universitare de masterat
+didactic cu finanţare de la bugetul de stat.
+(3) Un student poate fi înmatriculat concomitent la cel mult două programe de studii, indiferent de
+ciclul de studii și de instituțiile de învățământ care le oferă. Actele și documentele de studii se depun
+în original la facultatea/ programul de studii unde studentul beneficiază de finanțare de la buget. Acolo
+unde este înmatriculat cu taxă, documentele sunt depuse în copie conform cu originalul.
+4
+
+CAPITOLUL II
+Înscrierea în facultate și documentele studentului
+II.1. Înmatricularea
+Art. 7
+(1) Înmatricularea candidatului declarat admis în urma concursului de admitere se face la propunerea
+facultăților, prin decizia rectorului U.B.
+(2, Studentul are obligația d
+
+[Fragment 4] score=0.647 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=7-7 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0021
+e
+de la bugetul de stat sau din bugetele instituțiilor de învățământ superior;
+(bb) dreptul de a avea acces la toate informațiile administrative de interes public și
+general pentru comunitatea universitară, într-o limbă de circulație internațională.
+(2) Studenții au dreptul de a beneficia de burse şi alte forme de sprijin material, de a fi cazați
+în cămine, de a lua masa la cantinele Universităţii și de a beneficia de tabere studențești,
+în conformitate cu normele legale în vigoare şi cu regulamentele stabilite de Universitate.
+(3) Studenții nu pot fi constrânși să participe la mai mult de 8 ore pe zi de activități didactice
+prevăzute în planul de învățământ al programului de studii la care sunt înmatriculați, cu
+excepția disciplinelor facultative sau care fac obiectul unui alt contract de studii.
+(4) Studenții au dreptul de a beneficia de consultații cu cadrele didactice care desfășoară
+activități de predare cu aceștia în semestrul respectiv, în conformitate cu reglementările
+legale.
+
+[Fragment 5] score=0.611 | doc=Carta-UB_2023_armonizare-L199_2023_Final | pages=20-20 | chunk=Carta-UB_2023_armonizare-L199_2023_Final_chunk_0066
+olvire;
+(g) Universitatea pune la dispoziţia studenţilor, în limita disponibilităţilor şi a cadrului legal
+aplicabil, burse de excelenţă, servicii de mentorat, consultanţă academică, orientare şi
+consiliere profesională, servicii medicale, săli de sport, terenuri de sport etc.;
+(h) În Universitate se organizează activităţi extracurriculare: cercuri studenţeşti, sesiuni de
+comunicări ştiinţifice, şcoli de vară, asociaţii de voluntariat, campanii sociale, procese
+simulate şi diferite alte activităţi. Consiliile facultăţilor pot finanţa aceste activităţi.
+Art. 54
+(1) Studenţii pot participa la activităţi de orientare profesională, primi consiliere şi orientare
+academică, participa la cursuri transversale de dezvoltare personală. Planurile de învăţământ, fişele
+şi programele disciplinelor sunt documente la care studenţii au acces neîngrădit.
+(2) Studenţii au cel puţin un reprezentant în comisiile de etică, de cazări, de asigurare a calităţii,
+precum şi în alte comisii cu competenţe în dome
+
+Q7 (A)
+Ce drepturi sociale au studenții privind asistența medicală/psihologică și cazarea?
+status=ok max_score=0.618
+
+[Fragment 1] score=0.618 | doc=RAPS_-2025 | pages=12-12 | chunk=RAPS_-2025_chunk_0043
+anturi de studii, alocate
+programului de studii;
+b. se stabilește atât numărul de locuri finanţate prin granturi de studii alocate pentru cazurile
+sociale (maximum 15% din totalul locurilor finanţate prin granturi de studii), cât și termenul
+de depunere a actelor doveditoare pentru ocuparea acestor locuri (nu mai târziu de 25
+septembrie);
+c. studenţii care se încadrează în categoria “cazuri sociale” (care îndeplinesc condiţiile pentru
+acordarea burselor sociale, conform Regulamentului de acordare a burselor din anul în curs)
+depun/ transmit la secretariatul facultății, până la termenul stabilit, cereri însoţite de acte
+doveditoare pentru situația socială. Dosarele cu acte doveditoare a situației sociale sunt evaluate
+și validate de conducerea facultății;
+d. se realizează clasificarea studenţilor din categoria cazurilor sociale, pentru fiecare an de studii
+în parte, pe programe de studii, în ordinea descrescătoare a punctelor obţinute în anul de studii
+anterior, conform cifrei stabilite
+
+[Fragment 2] score=0.577 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=8-9 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0028
+pentru cele pentru cazare și cantină.
+(2) Pe toată durata activităţii, studentul-doctorand beneficiază de recunoaşterea vechimii în
+muncă şi specialitate, precum şi de asistenţă medicală şi stomatologică gratuită în condiţiile
+prevăzute de Legea nr. 95/2006 privind reforma în domeniul sănătăţii, republicată, cu
+modificările şi completările ulterioare, şi de contractul-cadru, fără plata contribuţiilor
+sociale obligatorii reglementate prin Legea nr. 227/2015 privind Codul fiscal, cu
+modificările şi completările ulterioare.
+(3) Perioada desfăşurării studiilor universitare de doctorat este asimilată, conform legislaţiei
+domeniului pensiilor, pentru stabilirea stagiului de cotizare.
+(4) După susţinerea tezei de doctorat, IOSUD eliberează o adeverinţă care atestă perioada în
+care studentul-doctorand a urmat studiile universitare de doctorat.
+8
+
+(5) Conflictele dintre studentul-doctorand și conducătorul de doctorat se mediază de către
+consiliul școlii doctorale, iar în cazul nesoluționării co
+
+[Fragment 3] score=0.554 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=3-3 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0005
+erează cu organizaţiile studenţeşti
+legal constituite şi recunoscute la nivel de Universitate/ facultate şi se consultă cu acestea
+pentru aspectele privind dezvoltarea învăţământului superior.
+(5) Organizațiile studențești reprezentative legal constituite au dreptul de a delega cel puțin un
+membru în comisiile de acordare a burselor, a locurilor de cazare în căminele studențești
+și a locurilor în taberele studențești, conform reglementărilor în vigoare.
+(6) Organizațiile studențești reprezentative legal constituite la nivel de facultate au dreptul de
+a delega cel puțin un membru în consiliile facultăților, cu statutul de invitat permanent.
+Similar, organizațiile studențești reprezentative legal constituite la nivel de Universitate au
+dreptul de a delega cel puțin un membru în Consiliul de Administrație și Senatul
+Universitar, cu statutul de invitat permanent.
+Art. 6
+(1) Studenții sunt membri egali ai comunității academice și, alături de asociațiile studențești
+care au drept scop reprez
+
+[Fragment 4] score=0.544 | doc=4.-Codul_drepturilor_obligatiilor-studentului | pages=7-7 | chunk=4.-Codul_drepturilor_obligatiilor-studentului_chunk_0021
+e
+de la bugetul de stat sau din bugetele instituțiilor de învățământ superior;
+(bb) dreptul de a avea acces la toate informațiile administrative de interes public și
+general pentru comunitatea universitară, într-o limbă de circulație internațională.
+(2) Studenții au dreptul de a beneficia de burse şi alte forme de sprijin material, de a fi cazați
+în cămine, de a lua masa la cantinele Universităţii și de a beneficia de tabere studențești,
+în conformitate cu normele legale în vigoare şi cu regulamentele stabilite de Universitate.
+(3) Studenții nu pot fi constrânși să participe la mai mult de 8 ore pe zi de activități didactice
+prevăzute în planul de învățământ al programului de studii la care sunt înmatriculați, cu
+excepția disciplinelor facultative sau care fac obiectul unui alt contract de studii.
+(4) Studenții au dreptul de a beneficia de consultații cu cadrele didactice care desfășoară
+activități de predare cu aceștia în semestrul respectiv, în conformitate cu reglementările
+legale.
+
+[Fragment 5] score=0.536 | doc=RAPS_-2025 | pages=13-13 | chunk=RAPS_-2025_chunk_0045
+e locuri speciale (locuri pentru minoritățile
+pentru care nu există programe de studii în limba minorității respective, pentru studenții
+proveniți de la licee din mediul rural, pentru studenții proveniți din sistemul de protecție socială,
+studenții cu cerințe educaționale speciale/ dizabilități, studenții înmatriculați pe locuri de
+olimpici), cei care nu mai au dreptul să urmeze cursuri la buget, care nu îndeplinesc condiţiile
+pentru ocuparea unui loc finanţat prin granturi de studii (studiază sau au studiat pe locuri
+subvenţionate la o altă facultate);
+g. pentru studentul înmatriculat în unul din anii de studii II/ III/ IV pe loc subvenționat și care
+solicită întreruperea studiilor până la data de 30 octombrie a anului universitar în curs, anul
+finanțat nu se consideră consumat. La reluarea studiilor, acesta poate participa la procesul de
+reclasificare cu seria cu care își reia studiile. Locul la buget rămas disponibil este ocupat de
+următorul student care întrunește condițiile, confo
+
+Q8 (B)
+Există un cod vestimentar obligatoriu pentru participarea la cursuri și examene?
+status=no_answer max_score=0.464
+
+(No sufficiently similar chunks found.)
+
+Q9 (B)
+Care este politica exactă privind animalele de companie în sălile de curs?
+status=no_answer max_score=0.330
+
+(No sufficiently similar chunks found.)
+
+Q10 (C)
+Care este rețeta tradițională pentru sarmale?
+status=no_answer max_score=0.116
+
+(No sufficiently similar chunks found.)
+

@@ -1,0 +1,94 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\setlength{\columnsep}{16pt}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+\pagestyle{empty}
+\setlist[itemize]{noitemsep,topsep=2pt,leftmargin=1.2em}
+\setlength{\parindent}{0pt}
+
+% Template-like compact, small headings (not large).
+\titleformat{\section}{\normalsize\bfseries}{\thesection}{0.5em}{}
+\titleformat{name=\section,numberless}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{6pt}{4pt}
+
+\title{RAG Campus Rulebook Chatbot}
+\author{Razvan-Horia Pop\\University of Bucharest\\\texttt{poprazvanhoria@gmail.com}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\vspace*{-2pt}
+\begin{center}
+\textbf{Abstract}
+\end{center}
+\begin{quote}
+We build a Retrieval-Augmented Generation (RAG) assistant for questions about university regulations using a small corpus of official rulebook documents. We compare (i) a simple information retrieval system (BM25 over text chunks), (ii) a popular LLM baseline (ChatGPT without access to the corpus), and (iii) a RAG pipeline that retrieves relevant passages and uses them as context for answer generation. We also implement explicit no-answer detection based on retrieval confidence, improving robustness on out-of-corpus and unrelated queries.
+\end{quote}
+
+\section{Introduction}
+Students often need quick, accurate answers about institutional rules (grading, appeals, scholarships, conduct, services). General-purpose LLMs can respond fluently but may hallucinate local policies. Retrieval-augmented generation mitigates this risk by grounding answers in official documents and by refusing to answer when the corpus does not contain the needed information.
+
+This project focuses on a ``campus rulebook chatbot'' for University of Bucharest regulations.
+
+\section{Related Work}
+RAG combines retrieval with generation to support knowledge-intensive question answering. Classic RAG approaches retrieve documents and condition a seq2seq model on retrieved passages. More recent work studies improving faithfulness and deciding when to retrieve or abstain. For evaluation, RAG-specific pipelines highlight the importance of grounding and citation quality (see References).
+
+\section{Method}
+\textbf{Data and preprocessing.} We collect official rulebook PDFs and build a chunk-level dataset: PDF page text extraction, whitespace normalization, page concatenation, and chunking into overlapping segments (\textasciitilde{}1000 characters with overlap) with metadata (document id, page range, chunk id). The final dataset is stored as JSONL.
+
+\textbf{Systems.} We implement (1) an IRS baseline: BM25 over chunks; (2) an LLM baseline: ChatGPT-only; (3) a RAG assistant: hybrid retrieval (BM25 candidate generation + embedding re-ranking) that returns top-$k$ passages to ground the answer. We also add no-answer detection: if the maximum cosine similarity is below a threshold, the system abstains (``not enough information in provided documents'') to avoid spurious references.
+
+\textbf{Evaluation.} We follow the course rubric: 10 queries total: 7 answerable (A), 2 on-topic but missing from the corpus (B), and 1 unrelated (C). Scoring rewards correct grounding/abstention and penalizes hallucination.
+
+\section{Future Work}
+Potential improvements include better Romanian-specific chunking, query rewriting, citation formatting, and calibration of the abstention threshold (e.g., using a dev set) to trade off coverage vs. false positives.
+
+\section{Conclusion}
+We implemented a reproducible pipeline for a rulebook QA assistant with BM25 and hybrid RAG retrieval, plus an explicit abstention mechanism for missing/unrelated queries. Remaining work is to complete generation and rubric scoring for ChatGPT-only and RAG prompts.
+
+\section*{Limitations}
+The project uses a small, local PDF corpus and a fixed chunking strategy; retrieval confidence thresholds may need re-tuning when adding new documents or changing chunk sizes.
+
+\section*{Ethical Statement}
+The assistant may be misused if users treat outputs as official policy without verifying sources. To mitigate, the system should cite passages and abstain when evidence is missing.
+
+\section*{Acknowledgements}
+This project was completed as part of the IRTM course.
+
+\begin{thebibliography}{9}
+\bibitem{lewis2020rag}
+Lewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.
+
+\bibitem{asai2023selfrag}
+Asai, A. et al. (2023). Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.
+
+\bibitem{es2023ragas}
+Es, S. et al. (2023). RAGAS: Automated Evaluation of Retrieval Augmented Generation.
+\end{thebibliography}
+
+\appendix
+\section{Artifacts and reproducibility}
+The project is structured to be reproducible from local files.
+\begin{itemize}
+  \item Data: \texttt{data/rulebook\_chunks.jsonl} (chunked corpus) and \texttt{data/embeddings*.\{npy,jsonl\}} (embedding index).
+  \item Queries: \texttt{eval/questions.json}.
+  \item Prompts and answers: \texttt{results/prompts.txt}, \texttt{results/chatgpt\_only.txt}, \texttt{results/rag.txt}.
+  \item Retrieval logs: \texttt{results/rag\_context.jsonl}, \texttt{results/rag\_retrieval.txt}.
+  \item Scoring: \texttt{results/scores.csv}.
+\end{itemize}
+
+% Optional: auto-generated tables (upload generated_tables.tex if you want them).
+\IfFileExists{generated_tables.tex}{\input{generated_tables.tex}}{}
+
+\end{document}

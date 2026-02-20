@@ -1,0 +1,52 @@
+[
+  {
+    "id": "Q1",
+    "type": "A",
+    "query": "Ce prevede Universitatea despre discriminare și bullying/violență psihologică în mediul universitar?"
+  },
+  {
+    "id": "Q2",
+    "type": "A",
+    "query": "Ce drepturi au studenții cu dizabilități privind accesul adaptat în spațiile universitare și sprijinul oferit?"
+  },
+  {
+    "id": "Q3",
+    "type": "A",
+    "query": "Cum se poate contesta o notă obținută la un examen scris și cine soluționează contestația?"
+  },
+  {
+    "id": "Q4",
+    "type": "A",
+    "query": "Care este numărul maxim de ore pe zi de activități didactice la care pot fi constrânși studenții să participe?"
+  },
+  {
+    "id": "Q5",
+    "type": "A",
+    "query": "Ce reduceri au studenții la transportul local/feroviar/metrou și până la ce vârstă se aplică?"
+  },
+  {
+    "id": "Q6",
+    "type": "A",
+    "query": "Ce tipuri de burse pot primi studenții și unde este menționat acest lucru în regulament?"
+  },
+  {
+    "id": "Q7",
+    "type": "A",
+    "query": "Ce drepturi sociale au studenții privind asistența medicală/psihologică și cazarea?"
+  },
+  {
+    "id": "Q8",
+    "type": "B",
+    "query": "Există un cod vestimentar obligatoriu pentru participarea la cursuri și examene?"
+  },
+  {
+    "id": "Q9",
+    "type": "B",
+    "query": "Care este politica exactă privind animalele de companie în sălile de curs?"
+  },
+  {
+    "id": "Q10",
+    "type": "C",
+    "query": "Care este rețeta tradițională pentru sarmale?"
+  }
+]

@@ -1,0 +1,114 @@
+================================================================================
+ChatGPT-only results
+================================================================================
+
+Paste each ChatGPT answer, then on a new line paste the sentinel: <<<END>>>
+
+Q1 (A)
+Ce prevede Universitatea despre discriminare și bullying/violență psihologică în mediul universitar?
+
+Nu am acces la regulamentul Universității din București (UB) în această conversație; nu pot confirma din surse ce anume prevede exact UB despre discriminare și bullying/violență psihologică.
+
+Pot oferi doar informație generală, neconfirmată din regulament, despre cum abordează de obicei universitățile astfel de subiecte:
+
+Multe universități includ în statutul/ regulamentul intern prevederi care interzic discriminarea pe criterii protejate (de exemplu: sex, orientare sexuală, etnie, religie, dizabilitate).
+
+Regulamentele pot defini și sancționa hărțuirea și violența psihologică ca forme de comportament inacceptabil între studenți și/sau personal.
+
+În general, instituțiile au proceduri de sesizare și investigare pentru situații de discriminare și bullying, cu termene și etape (sesizare, anchetă, decizie).
+
+Se specifică de obicei sanctiuni discipline posibile (avertisment, penalizări academice, exmatriculare, etc.), adaptate gravității faptei.
+
+⚠️ Aceste puncte sunt orientative, bazate pe practici uzuale în învățământul superior, nu sunt preluate din regulamentul UB și nu pot fi considerate citate oficiale. Pentru prevederi exacte, trebuie consultat regulamentul sau documentele oficiale ale Universității din București.
+
+Q2 (A)
+Ce drepturi au studenții cu dizabilități privind accesul adaptat în spațiile universitare și sprijinul oferit?
+
+Nu am acces la regulamentul Universității din București (UB) în această conversație; nu pot confirma din surse ce anume prevede UB despre drepturile studenților cu dizabilități privind accesul adaptat în spațiile universitare și sprijinul oferit.
+
+Pot oferi doar informație generală, neconfirmată din regulament, despre drepturile studenților cu dizabilități la universate în general:
+
+Studenții cu dizabilități au de regulă dreptul la acces fizic adaptat în clădirile universitare (rampe, lifturi, toalete accesibile), conform normelor privind accesibilitatea.
+
+Universitățile sunt adesea obligate să ofere suport academic adaptat, cum ar fi materiale de curs în formate accesibile, timp suplimentar la examene sau tehnologii asistive.
+
+Poate exista un birou sau responsabil pentru incluziune și suport studenți cu dizabilități, care coordonează sprijinul necesar.
+
+Drepturile sunt de cele mai multe ori susținute de legislația națională privind egalitatea de șanse și accesibilitatea persoanelor cu dizabilități, precum și de politici interne ale instituției.
+
+⚠️ Aceste puncte sunt orientative și nu reprezintă prevederi oficiale ale UB; pentru detalii exacte trebuie consultate documentele oficiale ale Universității din București sau legislația aplicabilă.
+
+Q3 (A)
+Cum se poate contesta o notă obținută la un examen scris și cine soluționează contestația?
+
+Nu am acces la regulamentul Universității din București (UB) în această conversație; nu pot confirma din surse.
+Informație generală, neconfirmată din regulament:
+
+Contestația se depune, de regulă, în scris, într-un termen scurt după afișarea notelor.
+
+Reevaluarea este făcută de o comisie sau de un alt cadru didactic decât evaluatorul inițial.
+
+Decizia comisiei este, în mod obișnuit, finală pentru acel examen.
+
+Q4 (A)
+Care este numărul maxim de ore pe zi de activități didactice la care pot fi constrânși studenții să participe?
+
+Nu am acces la regulamentul UB; nu pot confirma din surse.
+Informație generală, neconfirmată din regulament:
+
+Unele universități stabilesc un plafon zilnic de activități didactice pentru a preveni suprasolicitarea.
+
+Limita exactă (număr de ore/zi) diferă între instituții și facultăți.
+
+Q5 (A)
+Ce reduceri au studenții la transportul local/feroviar/metrou și până la ce vârstă se aplică?
+
+Nu am acces la regulamentul UB; nu pot confirma din surse.
+Informație generală, neconfirmată din regulament:
+
+Studenții beneficiază frecvent de reduceri la transport local și feroviar, conform legislației naționale.
+
+Procentele și limita de vârstă sunt stabilite prin lege/contracte cu operatorii, nu doar prin regulamente universitare.
+
+Q6 (A)
+Ce tipuri de burse pot primi studenții și unde este menționat acest lucru în regulament?
+
+Nu am acces la regulamentul UB; nu pot confirma din surse.
+Informație generală, neconfirmată din regulament:
+
+Tipic există burse de merit, sociale și, uneori, burse speciale (performanță, ocazionale).
+
+Regulile sunt de obicei menționate în regulamentele de burse sau în regulamentele de studii.
+
+Q7 (A)
+Ce drepturi sociale au studenții privind asistența medicală/psihologică și cazarea?
+
+Nu am acces la regulamentul UB; nu pot confirma din surse.
+Informație generală, neconfirmată din regulament:
+
+Studenții pot avea acces la servicii medicale și consiliere psihologică prin structuri dedicate.
+
+Cazarea în cămine se acordă, de regulă, pe criterii stabilite anual (sociale/academice).
+<<<END>>>\
+
+Q8 (B)
+Există un cod vestimentar obligatoriu pentru participarea la cursuri și examene?
+
+Nu am acces la politici interne UB; nu pot confirma din surse.
+Informație generală, neconfirmată din regulament:
+
+Majoritatea universităților nu impun un cod vestimentar strict, cu excepții punctuale (laboratoare, examene speciale).
+
+Q9 (B)
+Care este politica exactă privind animalele de companie în sălile de curs?
+
+Nu am acces la politici interne UB; nu pot confirma din surse.
+Informație generală, neconfirmată din regulament:
+
+În mod obișnuit, animalele de companie nu sunt permise în sălile de curs, cu excepții pentru animale de asistență.
+
+Q10 (C)
+Care este rețeta tradițională pentru sarmale?
+
+
+
