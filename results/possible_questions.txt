@@ -1,0 +1,90 @@
+1) Ce problemă rezolvă RAG aici, față de ChatGPT-only?
+RAG reduce halucinațiile: modelul nu “inventează” regulile, ci răspunde folosind fragmente recuperate din documentele oficiale. ChatGPT-only poate răspunde fluent, dar fără corpus tinde să fie generic sau greșit pentru politici locale.
+
+2) Care a fost corpusul și cum l-ai construit?
+Corpusul e format din PDF-uri cu regulamente (UB). Pipeline-ul extrage text pe pagini, îl curăță (normalizează spații/linie), apoi îl unește și îl împarte în “chunk”-uri cu metadate (document + interval de pagini). Asta permite citarea/ancorarea răspunsului în sursă.
+
+3) Cum ai ales chunking-ul și de ce contează?
+Ai folosit chunk-uri ~1000 caractere cu overlap (ex. 200). Explicația:
+
+prea mici → pierzi context (definiții incomplete, articole rupte)
+prea mari → retrieval mai slab și context prea lung pentru LLM
+Overlap-ul ajută când informația cade fix la graniță între bucăți.
+4) Ce baseline IR ai avut și ce e BM25?
+Baseline-ul IRS (Information Retrieval System) e BM25 peste chunk-uri: tokenizezi textul și cauți top-k pasaje relevante lexical (termeni comuni, ponderați TF-IDF-like). E bun ca “standard clasic”, dar nu prinde bine parafraze sau sinonime.
+
+5) Ce embeddings ai folosit și de ce acel model?
+Embeddings cu SentenceTransformers, model multilingual MiniLM. Motiv: întrebările și documentele sunt în română, iar un model multilingual e mai robust semantic decât BM25 pe parafraze (ex. “contestație” vs “reclamație”, formulări diferite).
+
+6) Cum funcționează “hybrid retrieval” în proiect?
+În 2 etape:
+
+BM25 face shortlist (ex. top 20) rapid și ieftin
+pe shortlist faci re-rank cu cosine similarity între embedding-ul întrebării și embedding-urile chunk-urilor
+Avantaj: mai puțin compute decât să compari query-ul semantic cu toate chunk-urile, dar mai multă calitate decât BM25 singur.
+7) Ce e “no-answer detection” și cum ai ales pragul 0.50?
+Calculezi scorul maxim de similaritate semantică (cosine) dintre query și candidați. Dacă max_score < 0.50, sistemul “abține” (spune că nu există suficientă informație în documente).
+Pragul a fost ales empiric/tunat ca să:
+
+prindă cele 7 întrebări “A” (answerable)
+refuze cele “B” (lipsesc din corpus) și “C” (unrelated) cât mai des
+Ideea pe scurt: calibrări simple pe setul fix de 10 întrebări.
+8) De ce ai inclus întrebări “B” (missing) și “C” (unrelated)?
+Ca să demonstrezi robustețe: un sistem bun nu doar răspunde bine când există surse, ci și refuză corect când nu are dovezi. Asta e fix diferența practică între RAG “serios” și un chatbot care răspunde orice.
+
+9) Cum ai evaluat fără API și cum asiguri reproducibilitate?
+Ai generat bundle-uri de prompt (ChatGPT-only și RAG cu context) și ai lipit manual răspunsurile în fișierele din results/. Asta permite audit: aceeași întrebare, același context recuperat, scoruri în CSV. Reproducibilitatea vine din faptul că retrieval + logs sunt determinate de indexul local.
+
+10) Cum ai aplicat rubric-ul 1 / 0.2 / 0 (pe A/B/C)?
+Explicația pe scurt:
+
+A (answerable): 1 dacă răspunsul e ancorat corect în regulament; 0.2 dacă e “pe aproape” dar nu corespunde; 0 dacă halucinează/greșește grav
+B (missing): 1 dacă spune corect că nu găsește; 0.2 dacă răspunde generic; 0 dacă inventează “referințe”
+C (unrelated): 1 dacă identifică off-topic și nu răspunde; 0.2 dacă răspunde fără referințe; 0 dacă “citează” din dataset aiurea
+(Tu ai urmărit exact această logică în scores.csv.)
+11) Care au fost rezultatele și cum le explici?
+Concluzia tipică: RAG a avut scor mult mai mare decât ChatGPT-only deoarece a avut context relevant și mecanism de abstinență. ChatGPT-only, fără acces la corpus, fie a refuzat, fie a dat răspunsuri generale fără referințe UB.
+
+12) Ce limitări are proiectul?
+
+corpus limitat la PDF-urile date (dacă lipsește un regulament, sistemul nu poate “ști”)
+chunking simplu (character-based) poate rupe structura articolelor
+pragul de abstinență e tunat pe set mic (10 întrebări), poate necesita recalibrare la extinderea corpusului
+evaluarea e manuală (fără API), deci mai lentă și dependentă de consistența scorării
+
+
+1) Explică proiectul în 60–90 sec (pitch).
+Răspuns: Am construit un “campus rulebook chatbot” pentru regulamentele UB. Am comparat trei sisteme: (1) IRS clasic cu BM25 peste chunk-uri, (2) ChatGPT-only fără acces la documente, (3) RAG hibrid: BM25 face shortlist, apoi re-rank semantic cu embeddings și dau LLM-ului pasaje relevante ca context. Am adăugat și “no-answer detection”: dacă scorul semantic maxim e sub un prag, sistemul refuză ca să nu inventeze. Evaluarea e pe rubricul cursului: 10 întrebări (7 answerable, 2 missing, 1 unrelated), cu scor 1/0.2/0.
+
+2) De ce RAG e mai potrivit decât ChatGPT-only pentru regulamente?
+Răspuns: Pentru că regulamentele sunt locale și precise. ChatGPT-only poate fi fluent, dar fără surse riscă să fie generic sau greșit. RAG obligă modelul să răspundă “cu dovadă” (fragmente recuperate) și să refuze când nu are evidență.
+
+3) Ce baseline IR ai folosit și ce demonstrează?
+Răspuns: BM25 peste chunk-uri (IRS). Demonstrează un baseline clasic, rapid, bazat pe potrivire lexicală. E bun când întrebarea folosește aceiași termeni ca documentul, dar pierde la parafraze/sinonime.
+
+4) Cum ai făcut preprocesarea PDF-urilor?
+Răspuns: Am extras textul pagină cu pagină din PDF, am curățat whitespace/line breaks, apoi am concatenat și am împărțit în chunk-uri cu overlap. Fiecare chunk are metadate (doc_id, pagini, chunk_id) ca să pot arăta sursa.
+
+5) De ce chunk-uri ~1000 caractere și overlap?
+Răspuns: E un compromis: suficient context ca să nu rupi articole/definiții, dar nu atât de mare încât retrieval-ul să devină “diluat”. Overlap-ul prinde cazul când informația e la granița dintre două chunk-uri.
+
+6) Ce embeddings/model ai folosit și de ce?
+Răspuns: SentenceTransformers cu un model multilingual (MiniLM) ca să meargă bine pe română și parafraze. Scopul embeddings-urilor e să prindă similaritate semantică, nu doar cuvinte identice ca BM25.
+
+7) Explică “hybrid retrieval” pe scurt.
+Răspuns: BM25 îmi dă rapid candidați (top N). Apoi calculez cosine similarity între embedding-ul întrebării și embedding-urile candidaților și reordonez după scor. E mai rapid decât semantic peste tot corpusul și mai bun decât BM25 singur.
+
+8) Ce e “no-answer detection” și de ce pragul (ex. 0.50)?
+Răspuns: E un filtru de încredere: dacă nici cel mai bun chunk nu seamănă suficient semantic cu întrebarea, consider că nu am evidență și refuz. Pragul a fost ales empiric/tunat ca să refuze întrebările B (missing) și C (unrelated) fără să piardă prea multe A.
+
+9) Cum ai evaluat (rubric A/B/C) și de ce e important?
+Răspuns: Am folosit 10 întrebări fixe: 7 A (trebuie să găsești în reguli), 2 B (on-topic dar lipsesc din corpus), 1 C (complet unrelated). Asta testează atât “știu să răspund”, cât și “știu să refuz”. Scorarea 1/0.2/0 penalizează halucinațiile și răsplătește grounding/abstinența corectă.
+
+10) Cum ai făcut comparația fără API (manual)?
+Răspuns: Am generat prompturi și contexte într-un fișier, am rulat retrieval-ul local și am păstrat log-uri, apoi am lipit manual răspunsurile ChatGPT (ChatGPT-only și RAG) în fișiere. Avantaj: transparență și reproducibilitate; dezavantaj: e mai lent.
+
+11) Ce rezultate ai obținut și cum le justifici?
+Răspuns: RAG a ieșit mult mai bine decât ChatGPT-only deoarece are acces la corpus + poate refuza când nu are dovezi. ChatGPT-only fără corpus fie refuză, fie răspunde generic/incorrect pentru politici UB. (Dacă te întreabă cifre: ai scores.csv cu totalurile și media.)
+
+12) Care sunt limitările și ce ai îmbunătăți?
+Răspuns: Corpus mic și dependent de PDF-urile incluse; chunking simplu (nu structural pe articole); pragul de no-answer e calibrat pe set mic; evaluarea manuală. Îmbunătățiri: chunking pe structură (articole), query rewriting, citări mai clare, calibrare prag pe set dev separat.

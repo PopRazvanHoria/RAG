@@ -3,13 +3,7 @@ import os
 from dataclasses import dataclass, asdict
 from pathlib import Path
 from typing import Iterator, List
-
-# NOTE: This script expects a PDF library such as pdfplumber to be installed:
-#   pip install pdfplumber
-# For scanned PDFs, you may also need OCR (e.g., pytesseract + pdf2image),
-# which is not included here to keep the example simple.
-
-import pdfplumber  # type: ignore[import]
+import pdfplumber
 
 
 RAW_DATA_DIR = Path("raw_data")
@@ -22,7 +16,7 @@ CHUNKS_PATH = OUTPUT_DIR / "rulebook_chunks.jsonl"
 class PageText:
     doc_id: str
     doc_title: str
-    page_number: int  # 1-based
+    page_number: int
     text: str
 
 
@@ -33,22 +27,20 @@ class ChunkRecord:
     chunk_id: str
     page_start: int
     page_end: int
-    position_in_doc: int  # 0-based index of the chunk in the document
+    position_in_doc: int
     text: str
 
 
 def iter_pdf_pages(pdf_path: Path) -> Iterator[PageText]:
     """Yield PageText for each page in a PDF file."""
     doc_id = pdf_path.stem
-    doc_title = pdf_path.stem  # you can customize this if you have nicer titles
+    doc_title = pdf_path.stem 
 
     with pdfplumber.open(pdf_path) as pdf:
-        for i, page in enumerate(pdf.pages, start=1):  # pages are 1-based
+        for i, page in enumerate(pdf.pages, start=1):
             text = page.extract_text() or ""
-            # Basic cleanup: strip extra whitespace
             text = "\n".join(line.strip() for line in text.splitlines() if line.strip())
             if not text:
-                # Page may be scanned-only; you could plug in OCR here later.
                 continue
             yield PageText(
                 doc_id=doc_id,
@@ -76,9 +68,8 @@ def chunk_document(pages: List[PageText],
     if not pages:
         return []
 
-    # Concatenate pages with markers so we can track approximate page ranges.
     full_text_parts = []
-    page_offsets = []  # (start_char_index, page_number)
+    page_offsets = []  
     current_pos = 0
 
     for page in pages:
@@ -100,7 +91,6 @@ def chunk_document(pages: List[PageText],
         if not chunk_text:
             break
 
-        # Estimate page range for this chunk using page_offsets.
         def page_for_pos(pos: int) -> int:
             last_page = pages[-1].page_number
             for offset, page_no in reversed(page_offsets):

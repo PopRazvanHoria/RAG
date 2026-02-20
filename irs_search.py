@@ -1,11 +1,7 @@
 import json
 from pathlib import Path
 from typing import List
-
-# Simple BM25-based IRS over rulebook_chunks.jsonl
-# Requires: pip install rank-bm25
-
-from rank_bm25 import BM25Okapi  # type: ignore[import]
+from rank_bm25 import BM25Okapi 
 
 DATA_PATH = Path("data/rulebook_chunks.jsonl")
 
@@ -22,7 +18,6 @@ def load_chunks(path: Path = DATA_PATH):
 
 
 def tokenize(text: str) -> List[str]:
-    # Very simple whitespace tokenizer; you can replace with a better one.
     return text.lower().split()
 
 
